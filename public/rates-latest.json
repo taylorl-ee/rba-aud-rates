@@ -1,149 +1,149 @@
 {
   "source": "RBA 4pm",
   "source_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
-  "as_at_aest": "2026-12-22T16:30:00+11:00",
-  "date": "2026-12-22",
+  "as_at_aest": "2026-12-23T16:35:00+11:00",
+  "date": "2026-12-23",
   "base": "AUD",
   "rates": [
     {
       "code": "CAD",
-      "per_aud": 0.9312,
-      "aud_per_unit": 1.0738831615120275,
+      "per_aud": 0.9317,
+      "aud_per_unit": 1.0733068584308254,
       "decimals": 4,
-      "title": "AU: 0.9312 CAD = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 0.9317 CAD = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "CHF",
-      "per_aud": 0.5616,
-      "aud_per_unit": 1.7806267806267806,
+      "per_aud": 0.5618,
+      "aud_per_unit": 1.7799928800284799,
       "decimals": 4,
-      "title": "AU: 0.5616 CHF = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 0.5618 CHF = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "CNY",
-      "per_aud": 4.3486,
-      "aud_per_unit": 0.22995906728602308,
+      "per_aud": 4.351,
+      "aud_per_unit": 0.22983222247759136,
       "decimals": 4,
-      "title": "AU: 4.3486 CNY = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 4.3510 CNY = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "EUR",
-      "per_aud": 0.6067,
-      "aud_per_unit": 1.6482610845557937,
+      "per_aud": 0.6074,
+      "aud_per_unit": 1.6463615409944021,
       "decimals": 4,
-      "title": "AU: 0.6067 EUR = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 0.6074 EUR = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "GBP",
-      "per_aud": 0.5081,
-      "aud_per_unit": 1.96811651249754,
+      "per_aud": 0.5083,
+      "aud_per_unit": 1.9673421207948063,
       "decimals": 4,
-      "title": "AU: 0.5081 GBP = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 0.5083 GBP = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "HKD",
-      "per_aud": 5.0785,
-      "aud_per_unit": 0.19690853598503494,
+      "per_aud": 5.0834,
+      "aud_per_unit": 0.1967187315576189,
       "decimals": 4,
-      "title": "AU: 5.0785 HKD = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 5.0834 HKD = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "IDR",
-      "per_aud": 11953.0,
-      "aud_per_unit": 8.366100560528738e-05,
+      "per_aud": 11964.0,
+      "aud_per_unit": 8.358408559010364e-05,
       "decimals": 0,
-      "title": "AU: 11953 IDR = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 11964 IDR = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "INR",
-      "per_aud": 59.97,
-      "aud_per_unit": 0.01667500416875104,
+      "per_aud": 60.29,
+      "aud_per_unit": 0.01658649859014762,
       "decimals": 2,
-      "title": "AU: 59.97 INR = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 60.29 INR = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "JPY",
-      "per_aud": 104.78,
-      "aud_per_unit": 0.00954380606986066,
+      "per_aud": 104.86,
+      "aud_per_unit": 0.009536524890329964,
       "decimals": 2,
-      "title": "AU: 104.78 JPY = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 104.86 JPY = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "KRW",
-      "per_aud": 868.11,
-      "aud_per_unit": 0.0011519277510914515,
+      "per_aud": 867.79,
+      "aud_per_unit": 0.0011523525276852695,
       "decimals": 2,
-      "title": "AU: 868.11 KRW = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 867.79 KRW = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "MYR",
-      "per_aud": 2.7118,
-      "aud_per_unit": 0.36875875802050295,
+      "per_aud": 2.7096,
+      "aud_per_unit": 0.3690581635665781,
       "decimals": 4,
-      "title": "AU: 2.7118 MYR = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 2.7096 MYR = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "NZD",
-      "per_aud": 1.2088,
-      "aud_per_unit": 0.8272667107875579,
+      "per_aud": 1.2096,
+      "aud_per_unit": 0.8267195767195767,
       "decimals": 4,
-      "title": "AU: 1.2088 NZD = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 1.2096 NZD = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "PGK",
-      "per_aud": 2.9308,
-      "aud_per_unit": 0.3412037668895865,
+      "per_aud": 2.934,
+      "aud_per_unit": 0.34083162917518744,
       "decimals": 4,
-      "title": "AU: 2.9308 PGK = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 2.9340 PGK = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "PHP",
-      "per_aud": 41.63,
-      "aud_per_unit": 0.024021138601969732,
+      "per_aud": 41.7,
+      "aud_per_unit": 0.023980815347721823,
       "decimals": 2,
-      "title": "AU: 41.63 PHP = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 41.70 PHP = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "SGD",
-      "per_aud": 0.8439,
-      "aud_per_unit": 1.1849745230477544,
+      "per_aud": 0.8447,
+      "aud_per_unit": 1.1838522552385462,
       "decimals": 4,
-      "title": "AU: 0.8439 SGD = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 0.8447 SGD = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "THB",
-      "per_aud": 22.16,
-      "aud_per_unit": 0.04512635379061372,
+      "per_aud": 22.15,
+      "aud_per_unit": 0.045146726862302484,
       "decimals": 2,
-      "title": "AU: 22.16 THB = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 22.15 THB = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "TWD",
-      "per_aud": 21.46,
-      "aud_per_unit": 0.046598322460391424,
+      "per_aud": 21.5,
+      "aud_per_unit": 0.046511627906976744,
       "decimals": 2,
-      "title": "AU: 21.46 TWD = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 21.50 TWD = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "USD",
-      "per_aud": 0.6483,
-      "aud_per_unit": 1.5424957581366652,
+      "per_aud": 0.6487,
+      "aud_per_unit": 1.5415446277169722,
       "decimals": 4,
-      "title": "AU: 0.6483 USD = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 0.6487 USD = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "VND",
-      "per_aud": 16929.0,
-      "aud_per_unit": 5.9070234508831e-05,
+      "per_aud": 16891.0,
+      "aud_per_unit": 5.920312592504884e-05,
       "decimals": 0,
-      "title": "AU: 16929 VND = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 16891 VND = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     },
     {
       "code": "XDR",
-      "per_aud": 0.4878,
-      "aud_per_unit": 2.050020500205002,
+      "per_aud": 0.4883,
+      "aud_per_unit": 2.047921359819783,
       "decimals": 4,
-      "title": "AU: 0.4878 SDR = 1 AUD 2026-12-22 RBA 4.00 pm Eastern Australian time"
+      "title": "AU: 0.4883 SDR = 1 AUD 2026-12-23 RBA 4.00 pm Eastern Australian time"
     }
   ]
 }
